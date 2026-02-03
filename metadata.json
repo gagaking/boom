@@ -1,0 +1,5 @@
+{
+  "name": "提示词架构师4.0",
+  "description": "一个强大的工具，用于从图片批量生成详细的AI图像提示词，并通过智能替换主题来复用它们。",
+  "requestFramePermissions": []
+}
